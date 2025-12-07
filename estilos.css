@@ -1,0 +1,54 @@
+body {
+    background-image: url("https://static.vecteezy.com/system/resources/previews/005/568/216/non_2x/seamless-pattern-for-web-page-electronics-and-computer-set-of-doodle-elements-endless-wallpaper-vector.jpg");
+    background-size: cover;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 50px;
+    color: #D2691E;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Caveat', cursive;
+    font-size: 30px;
+    color: #00008B;
+}
+
+h3 {
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    color: #008B8B;
+}
+
+p, li {
+    font-family: Arial, sans-serif;
+}
+
+a:visited {
+    color: gray;
+}
+
+a:hover {
+    font-weight: bold;
+    color: red;
+}
+
+a:active {
+    color: green;
+}
+
+table {
+    width: 33%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: AntiqueWhite;
+}
+
+table, th, td {
+    border: 1px solid brown;
+    padding: 8px;
+    text-align: center;
+}

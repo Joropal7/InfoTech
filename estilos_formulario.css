@@ -1,0 +1,51 @@
+body {
+    background-color: AntiqueWhite;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-size: 25px;
+    color: brown;
+    font-family: Arial, sans-serif;
+}
+
+label {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+form {
+    max-width: 700px;
+    margin: 0;
+}
+
+.campo {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 15px;
+}
+
+.campo.checkbox {
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    align-items: center;
+}
+
+.botones {
+    margin-top: 20px;
+}
+
+.btn-volver {
+    background-color: brown;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 10px;
+}
